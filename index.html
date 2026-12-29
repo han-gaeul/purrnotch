@@ -66,83 +66,177 @@
   <div class="container">
     <nav>
       <div class="logo">🐱 PurrNotch <span class="badge">macOS 14+</span></div>
-      <a href="#pricing" class="btn btn-ghost" style="padding: 9px 16px; font-size: 13px;">다운로드</a>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <button id="langToggle" class="btn btn-ghost" style="padding: 8px 12px; font-size: 12px; cursor: pointer;">EN</button>
+        <a href="#pricing" data-i18n="navDownload" class="btn btn-ghost" style="padding: 9px 16px; font-size: 13px;">다운로드</a>
+      </div>
     </nav>
 
     <section class="hero">
       <div class="notch-preview">
         <img src="./cat_avatar.png" alt="PurrNotch 3D Cat" />
         <div>
-          <div style="font-size: 12px; color: #ff9f43; font-weight: 700;">⏱️ 25:00 집중 중 · 야옹~ 🧡</div>
-          <div style="font-size: 16px; font-weight: 700; margin: 4px 0;">노치를 열면 내 작업 비서가 기다려요</div>
-          <div style="font-size: 12px; color: #a1a1aa;">셸프 드래그 · AirDrop · 클립보드 · 음악 · 1초 거울</div>
+          <div data-i18n="previewMood" style="font-size: 12px; color: #ff9f43; font-weight: 700;">⏱️ 25:00 집중 중 · 야옹~ 🧡</div>
+          <div data-i18n="previewTitle" style="font-size: 16px; font-weight: 700; margin: 4px 0;">노치를 열면 내 작업 비서가 기다려요</div>
+          <div data-i18n="previewSub" style="font-size: 12px; color: #a1a1aa;">셸프 드래그 · AirDrop · 클립보드 · 음악 · 1초 거울</div>
         </div>
       </div>
 
-      <span class="badge">✨ 맥북 노치 컴패니언 + 생산성 허브</span>
-      <h1>맥북 노치에 사는 고양이,<br /><span>매일 쓰는 5가지 도구</span></h1>
-      <p>쓰다듬으면 야옹~ 우는 귀여운 3D 고양이 5종과, 파일 임시 셸프·AirDrop·클립보드 히스토리·미디어 제어·1초 거울을 노치 하나에 담았습니다.</p>
+      <span data-i18n="heroBadge" class="badge">✨ 맥북 노치 컴패니언 + 생산성 허브</span>
+      <h1 data-i18n-html="heroH1">맥북 노치에 사는 고양이,<br /><span>매일 쓰는 5가지 도구</span></h1>
+      <p data-i18n="heroDesc">쓰다듬으면 야옹~ 우는 귀여운 3D 고양이 5종과, 파일 임시 셸프·AirDrop·클립보드 히스토리·미디어 제어·1초 거울을 노치 하나에 담았습니다.</p>
 
       <div class="cta-row">
-        <a href="./PurrNotch-1.0-macOS.zip" class="btn btn-primary">PurrNotch 다운로드 (macOS)</a>
-        <a href="#features" class="btn btn-ghost">기능 보기</a>
+        <a href="./PurrNotch-1.0-macOS.zip" data-i18n="ctaDownload" class="btn btn-primary">PurrNotch 다운로드 (macOS)</a>
+        <a href="#features" data-i18n="ctaFeatures" class="btn btn-ghost">기능 보기</a>
       </div>
     </section>
 
     <section id="features" class="grid">
       <div class="card">
         <div style="font-size: 24px;">⏱️</div>
-        <h3>3D 펫 & 포모도로</h3>
-        <p>치즈·고등어·삼색·턱시도·깜냥 5종. 클릭하면 &gt;&lt; 표정으로 야옹~ 울고 집중 타이머를 함께 달립니다.</p>
+        <h3 data-i18n="f1Title">3D 펫 & 포모도로</h3>
+        <p data-i18n="f1Desc">치즈·고등어·삼색·턱시도·깜냥 5종. 클릭하면 &gt;&lt; 표정으로 야옹~ 울고 집중 타이머를 함께 달립니다.</p>
       </div>
       <div class="card">
         <div style="font-size: 24px;">📥</div>
-        <h3>양방향 셸프 & AirDrop</h3>
-        <p>파일을 노치에 던져두고 다른 앱으로 드래그해서 꺼내거나 원클릭 AirDrop 전송.</p>
+        <h3 data-i18n="f2Title">양방향 셸프 & AirDrop</h3>
+        <p data-i18n="f2Desc">파일을 노치에 던져두고 다른 앱으로 드래그해서 꺼내거나 원클릭 AirDrop 전송.</p>
       </div>
       <div class="card">
         <div style="font-size: 24px;">📋</div>
-        <h3>클립보드 히스토리</h3>
-        <p>최근 복사한 텍스트·링크 12개를 자동 저장해 1초 만에 다시 복사.</p>
+        <h3 data-i18n="f3Title">클립보드 히스토리</h3>
+        <p data-i18n="f3Desc">최근 복사한 텍스트·링크 12개를 자동 저장해 1초 만에 다시 복사.</p>
       </div>
       <div class="card">
         <div style="font-size: 24px;">🎵</div>
-        <h3>올인원 미디어 제어</h3>
-        <p>Apple Music, Spotify는 물론 유튜브·크롬 재생까지 노치에서 바로 제어.</p>
+        <h3 data-i18n="f4Title">올인원 미디어 제어</h3>
+        <p data-i18n="f4Desc">Apple Music, Spotify는 물론 유튜브·크롬 재생까지 노치에서 바로 제어.</p>
       </div>
       <div class="card">
         <div style="font-size: 24px;">📷</div>
-        <h3>회의 전 1초 거울</h3>
-        <p>화상회의 들어가기 직전 노치에서 클릭 한 번으로 내 모습 빠르게 체크.</p>
+        <h3 data-i18n="f5Title">회의 전 1초 거울</h3>
+        <p data-i18n="f5Desc">화상회의 들어가기 직전 노치에서 클릭 한 번으로 내 모습 빠르게 체크.</p>
       </div>
     </section>
 
     <section id="pricing" class="pricing">
       <div class="price-card">
         <span class="badge">Free</span>
-        <h3>스타터 버전</h3>
-        <div class="price">₩0 <span>/ 무료</span></div>
+        <h3 data-i18n="freeTitle">스타터 버전</h3>
+        <div data-i18n-html="freePrice" class="price">₩0 <span>/ 무료</span></div>
         <ul>
-          <li>✓ 치즈냥 3D 노치 펫</li>
-          <li>✓ 포모도로 집중 타이머</li>
-          <li>✓ 파일 임시 셸프</li>
+          <li data-i18n="freeL1">✓ 치즈냥 3D 노치 펫</li>
+          <li data-i18n="freeL2">✓ 포모도로 집중 타이머</li>
+          <li data-i18n="freeL3">✓ 파일 임시 셸프</li>
         </ul>
-        <a href="./PurrNotch-1.0-macOS.zip" class="btn btn-ghost" style="width:100%; justify-content:center;">무료 다운로드</a>
+        <a href="./PurrNotch-1.0-macOS.zip" data-i18n="freeBtn" class="btn btn-ghost" style="width:100%; justify-content:center;">무료 다운로드</a>
       </div>
       <div class="price-card pro">
-        <span class="badge">Early Bird 특가</span>
+        <span data-i18n="proBadge" class="badge">Early Bird 특가</span>
         <h3>PurrNotch Pro</h3>
-        <div class="price">$5 <span style="text-decoration: line-through; opacity: 0.55; margin-right: 4px;">$9</span> <span>/ 평생 소장</span></div>
+        <div data-i18n-html="proPrice" class="price">$5 <span style="text-decoration: line-through; opacity: 0.55; margin-right: 4px;">$9</span> <span>/ 평생 소장</span></div>
         <ul>
-          <li>✓ 3D 고양이 5종 전체 + 야옹 리액션</li>
-          <li>✓ 클립보드 히스토리 & 원클릭 AirDrop</li>
-          <li>✓ 1초 거울 & 올인원 미디어 컨트롤</li>
+          <li data-i18n="proL1">✓ 3D 고양이 5종 전체 + 야옹 리액션</li>
+          <li data-i18n="proL2">✓ 클립보드 히스토리 & 원클릭 AirDrop</li>
+          <li data-i18n="proL3">✓ 1초 거울 & 올인원 미디어 컨트롤</li>
         </ul>
-        <a href="https://buy.polar.sh/polar_cl_lzLG1im0UiMxVmhVABrej15BbVAq1qngbQfg54O9dTr" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%; justify-content:center;">Pro 구매하기 ($5)</a>
+        <a href="https://buy.polar.sh/polar_cl_lzLG1im0UiMxVmhVABrej15BbVAq1qngbQfg54O9dTr" target="_blank" rel="noopener" data-i18n="proBtn" class="btn btn-primary" style="width:100%; justify-content:center;">Pro 구매하기 ($5)</a>
       </div>
     </section>
 
-    <footer>© 2026 PurrNotch. Built for macOS.</footer>
+    <footer>© 2026 PurrNotch by Autumn Labs. Built for macOS.</footer>
   </div>
+
+  <script>
+    const i18n = {
+      ko: {
+        navDownload: '다운로드',
+        previewMood: '⏱️ 25:00 집중 중 · 야옹~ 🧡',
+        previewTitle: '노치를 열면 내 작업 비서가 기다려요',
+        previewSub: '셸프 드래그 · AirDrop · 클립보드 · 음악 · 1초 거울',
+        heroBadge: '✨ 맥북 노치 컴패니언 + 생산성 허브',
+        heroH1: '맥북 노치에 사는 고양이,<br /><span>매일 쓰는 5가지 도구</span>',
+        heroDesc: '쓰다듬으면 야옹~ 우는 귀여운 3D 고양이 5종과, 파일 임시 셸프·AirDrop·클립보드 히스토리·미디어 제어·1초 거울을 노치 하나에 담았습니다.',
+        ctaDownload: 'PurrNotch 다운로드 (macOS)',
+        ctaFeatures: '기능 보기',
+        f1Title: '3D 펫 & 포모도로',
+        f1Desc: '치즈·고등어·삼색·턱시도·깜냥 5종. 클릭하면 >< 표정으로 야옹~ 울고 집중 타이머를 함께 달립니다.',
+        f2Title: '양방향 셸프 & AirDrop',
+        f2Desc: '파일을 노치에 던져두고 다른 앱으로 드래그해서 꺼내거나 원클릭 AirDrop 전송.',
+        f3Title: '클립보드 히스토리',
+        f3Desc: '최근 복사한 텍스트·링크 12개를 자동 저장해 1초 만에 다시 복사.',
+        f4Title: '올인원 미디어 제어',
+        f4Desc: 'Apple Music, Spotify는 물론 유튜브·크롬 재생까지 노치에서 바로 제어.',
+        f5Title: '회의 전 1초 거울',
+        f5Desc: '화상회의 들어가기 직전 노치에서 클릭 한 번으로 내 모습 빠르게 체크.',
+        freeTitle: '스타터 버전',
+        freePrice: '₩0 <span>/ 무료</span>',
+        freeL1: '✓ 치즈냥 3D 노치 펫',
+        freeL2: '✓ 포모도로 집중 타이머',
+        freeL3: '✓ 파일 임시 셸프',
+        freeBtn: '무료 다운로드',
+        proBadge: 'Early Bird 특가',
+        proPrice: '$5 <span style="text-decoration: line-through; opacity: 0.55; margin-right: 4px;">$9</span> <span>/ 평생 소장</span>',
+        proL1: '✓ 3D 고양이 5종 전체 + 야옹 리액션',
+        proL2: '✓ 클립보드 히스토리 & 원클릭 AirDrop',
+        proL3: '✓ 1초 거울 & 올인원 미디어 컨트롤',
+        proBtn: 'Pro 구매하기 ($5)'
+      },
+      en: {
+        navDownload: 'Download',
+        previewMood: '⏱️ 25:00 Focusing · Meow~ 🧡',
+        previewTitle: 'Your cozy productivity hub inside the notch',
+        previewSub: 'Drag Shelf · AirDrop · Clipboard · Media · 1-Sec Mirror',
+        heroBadge: '✨ MacBook Notch Companion + Productivity Hub',
+        heroH1: 'A 3D cat in your MacBook notch,<br /><span>plus 5 daily power tools</span>',
+        heroDesc: 'Adopt 5 interactive 3D cats that purr and meow when petted, paired with a two-way File Shelf, AirDrop, Clipboard History, Media Controls & 1-Sec Mirror.',
+        ctaDownload: 'Download PurrNotch (macOS)',
+        ctaFeatures: 'See Features',
+        f1Title: '3D Cat & Pomodoro',
+        f1Desc: '5 adorable 3D cats. Pet them for happy >< expressions & meows while crushing focus sessions.',
+        f2Title: 'Two-Way Shelf & AirDrop',
+        f2Desc: 'Drop files into the notch, drag them out anywhere, or send via 1-click AirDrop & beautify screenshots.',
+        f3Title: 'Clipboard History',
+        f3Desc: 'Automatically saves your last 12 copied texts and links for instant 1-click re-copy.',
+        f4Title: 'All-in-One Media Control',
+        f4Desc: 'Control Apple Music, Spotify, and YouTube in your browser—and your cat wears headphones while playing!',
+        f5Title: '1-Sec Meeting Mirror',
+        f5Desc: 'Quickly check yourself right from the notch before hopping on a video call.',
+        freeTitle: 'Starter',
+        freePrice: '$0 <span>/ 3-Day Pro Trial</span>',
+        freeL1: '✓ Ginger 3D Notch Cat',
+        freeL2: '✓ Pomodoro Focus Timer',
+        freeL3: '✓ Two-Way File Shelf',
+        freeBtn: 'Free Download',
+        proBadge: 'Early Bird Special',
+        proPrice: '$5 <span style="text-decoration: line-through; opacity: 0.55; margin-right: 4px;">$9</span> <span>/ Lifetime</span>',
+        proL1: '✓ All 5 3D Cats + 1-Click Screenshot Beautifier',
+        proL2: '✓ Clipboard History & 1-Click AirDrop',
+        proL3: '✓ 1-Sec Mirror & Live Media Controls',
+        proBtn: 'Get PurrNotch Pro ($5)'
+      }
+    };
+
+    let currentLang = (navigator.language || '').toLowerCase().startsWith('ko') ? 'ko' : 'en';
+    function applyLang(lang) {
+      currentLang = lang;
+      const dict = i18n[lang];
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const k = el.getAttribute('data-i18n-html');
+        if (dict[k]) el.innerHTML = dict[k];
+      });
+      document.getElementById('langToggle').textContent = lang === 'ko' ? 'EN' : '한국어';
+    }
+    document.getElementById('langToggle').addEventListener('click', () => {
+      applyLang(currentLang === 'ko' ? 'en' : 'ko');
+    });
+    applyLang(currentLang);
+  </script>
 </body>
 </html>
